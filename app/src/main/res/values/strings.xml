@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trợ Lý Giọng Nói</string>
+    <string name="accessibility_desc">Cho phép Trợ Lý Giọng Nói bấm nút, cuộn, quay lại, về màn hình chính, mở thông báo và tự bấm nút gọi trong Zalo theo lệnh giọng nói của bạn. Ứng dụng không gửi nội dung màn hình đi đâu cả.</string>
+</resources>
